@@ -1,0 +1,11 @@
+﻿# Arquivo privados de configuracao
+BBConnectAPI/BBConnectAPI/config.txt	
+BBConnectAPI/BBConnectAPI/config-homologacao.txt
+BBConnectAPI/bin
+BBConnectAPI/obj
+.vs/
+
+# Arquivos de configuração sensíveis
+prod.env
+config-homologacao.txt
+config.txt

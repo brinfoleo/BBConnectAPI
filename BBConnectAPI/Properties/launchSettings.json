@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "BBConnectAPI": {
+      "commandName": "Project",
+      "commandLineArgs": "-l",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "development"
+      }
+    }
+  }
+}
